@@ -1,0 +1,10 @@
+Block texture placeholders needed for crusher block (16x16 pixels each):
+
+crusher_top.png - Top face of the crusher block
+crusher_bottom.png - Bottom face of the crusher block  
+crusher_side.png - Side faces of the crusher block
+crusher_front.png - Front face when crusher is off (lit=false)
+crusher_front_on.png - Front face when crusher is working (lit=true)
+
+All textures should be 16x16 pixels in PNG format.
+The front textures should show the difference between idle and active states.

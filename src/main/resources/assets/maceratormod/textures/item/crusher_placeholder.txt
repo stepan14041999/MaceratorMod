@@ -1,0 +1,5 @@
+Item texture placeholder for crusher block item:
+
+crusher.png - 16x16 pixel texture for the crusher item in inventory
+Should match the front face of the block or be a simplified version
+This texture is used when the crusher appears in player inventory, creative menu, etc.

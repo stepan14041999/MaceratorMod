@@ -1,0 +1,14 @@
+{
+  "type": "maceratormod:crushing",
+  "cookingtime": 200,
+  "energy": 20,
+  "ingredient": {
+    "item": "minecraft:gold_ore"
+  },
+  "results": [
+    {
+      "count": 4,
+      "id": "minecraft:gold_ingot"
+    }
+  ]
+}

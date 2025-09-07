@@ -1,0 +1,18 @@
+{
+  "type": "maceratormod:crushing",
+  "cookingtime": 200,
+  "energy": 10,
+  "ingredient": {
+    "item": "minecraft:iron_ore"
+  },
+  "results": [
+    {
+      "count": 4,
+      "id": "minecraft:iron_ingot"
+    },
+    {
+      "count": 1,
+      "id": "minecraft:copper_ingot"
+    }
+  ]
+}

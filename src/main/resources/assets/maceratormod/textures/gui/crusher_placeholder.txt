@@ -1,0 +1,8 @@
+This is a placeholder for the GUI texture file crusher.png
+The GUI should be 176x166 pixels and contain:
+- Main background (176x166)
+- Progress arrow (26x16 pixels at coordinates 176,0)  
+- Energy bar (16x52 pixels at coordinates 176,16)
+- Slot backgrounds for input and output slots
+- Player inventory background
+- Title area
